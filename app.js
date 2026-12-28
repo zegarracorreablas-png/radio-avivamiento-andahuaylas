@@ -33,8 +33,8 @@
   };
 
   const MESSAGES_DATA = [
-    { id: 'm1', title: 'Cuando el fuego no se apaga', speaker: 'Radio Avivamiento Andahuaylas', category: 'Avivamiento', date: '27 Dic 2026', durationSec: 2145, desc: 'Un llamado a mantener encendida la comunión diaria con el Espíritu Santo.' },
-    { id: 'm2', title: 'Fe en medio de la tormenta', speaker: 'Ministerio de Enseñanza', category: 'Fe', date: '24 Dic 2026', durationSec: 1820, desc: 'Principios prácticos del Salmo 46 para conservar la calma.' },
+    { id: 'm1', title: 'El Rio de Dios', speaker: 'Apóstol Rony Chaves', category: 'Avivamiento', date: '27 Dic 2026', durationSec: 2700, desc: 'El Río de Dios.', audio: 'audio/el-rio-de-dios.mp3' },
+    { id: 'm2', title: 'Adoración Apostólica', speaker: 'Dawidh Alves', category: 'Adoración', date: '27 Dic 2026', durationSec: 2700, desc: 'Adoración Apostólica.', audio: 'audio/adoracion-apostolica.mp3 },
     { id: 'm3', title: 'Restaurando el altar familiar', speaker: 'Área de Familia', category: 'Familia', date: '21 Dic 2026', durationSec: 2490, desc: 'Hábitos de gratitud, perdón y oración en casa.' },
     { id: 'm4', title: 'Una generación con propósito', speaker: 'Red de Jóvenes', category: 'Jóvenes', date: '18 Dic 2026', durationSec: 1650, desc: 'Viviendo con convicción y alegría en la comunidad.' },
     { id: 'm5', title: 'El poder de la intercesión perseverante', speaker: 'Ministerio de Oración', category: 'Oración', date: '14 Dic 2026', durationSec: 1985, desc: 'Claves bíblicas para orar con expectativa y sin desmayar.' },
