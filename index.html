@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Radio Avivamiento Andahuaylas — Una Radio con Poder de Dios</title>
+  <meta name="description" content="Escucha en vivo Radio Avivamiento Andahuaylas. Una Radio con Poder de Dios desde Andahuaylas, Apurímac, Perú. WhatsApp +51 950 086 926." />
+
+  <!-- PWA & Mobile App Meta -->
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#0c3694" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Avivamiento" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon-64.png" />
+
+  <!-- Open Graph / WhatsApp / Facebook Link Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Radio Avivamiento Andahuaylas — En Vivo" />
+  <meta property="og:description" content="Una Radio con Poder de Dios. Escucha nuestra transmisión en vivo desde Andahuaylas, Apurímac, Perú. WhatsApp: +51 950 086 926." />
+  <link rel="canonical" href="https://zegarracorreablas-png.github.io/radio-avivamiento-andahuaylas/" />
+  <meta property="og:url" content="https://zegarracorreablas-png.github.io/radio-avivamiento-andahuaylas/" />
+  <meta property="og:image" content="https://zegarracorreablas-png.github.io/radio-avivamiento-andahuaylas/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Radio Avivamiento Andahuaylas — En Vivo" />
+  <meta name="twitter:description" content="Una Radio con Poder de Dios. Transmisión en vivo 24/7." />
+  <meta name="twitter:image" content="https://zegarracorreablas-png.github.io/radio-avivamiento-andahuaylas/og-image.jpg" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <!-- Top Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <button id="brandHomeBtn" type="button" class="brand-btn min-w-0">
+        <div class="logo-chip">
+          <img src="./icons/logo.webp" onerror="this.src='./icons/logo.jpg'" alt="Radio Avivamiento Andahuaylas" />
+        </div>
+        <div class="min-w-0">
+          <div class="brand-title-row">
+            <span id="headerStationName" class="brand-name truncate">Radio Avivamiento Andahuaylas</span>
+            <span class="status-pill">
+              <span id="headerStatusDot" class="status-dot"></span>
+              <span id="headerStatusText">En línea</span>
+            </span>
+          </div>
+          <p id="headerSubtitle" class="brand-sub truncate">Una Radio con Poder de Dios · Andahuaylas, Perú</p>
+        </div>
+      </button>
+
+      <div class="header-actions">
+        <button id="headerTimerBadge" type="button" class="btn btn-sm hidden" title="Cancelar temporizador">
+          <span id="headerTimerText" class="mono tabular">15:00</span>
+        </button>
+
+        <button id="installAppBtn" type="button" class="btn btn-accent btn-sm" title="Instalar app en tu celular o PC">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span class="hide-mobile">Instalar App</span>
+        </button>
+
+        <a id="headerWhatsappLink" href="https://wa.me/51950086926" target="_blank" rel="noopener noreferrer" class="btn btn-sm hide-mobile" title="WhatsApp de Cabina">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--whatsapp)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          <span class="tabular">950 086 926</span>
+        </a>
+
+        <button id="themeToggleBtn" type="button" class="btn btn-icon" aria-label="Cambiar tema claro u oscuro" title="Modo claro / oscuro">
+          <svg id="iconSun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg id="iconMoon" width="16" height="16" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+
+        <button id="openSettingsBtn" type="button" class="btn btn-icon" aria-label="Ajustes" title="Ajustes de señal y emisora">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="app-nav" aria-label="Navegación principal">
+      <div class="nav-inner">
+        <button data-tab="live" class="nav-tab active" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"/></svg>
+          <span>En Vivo</span>
+        </button>
+        <button data-tab="schedule" class="nav-tab" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span>Programación</span>
+        </button>
+        <button data-tab="messages" class="nav-tab" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+          <span>Mensajes</span>
+        </button>
+        <button data-tab="prayer" class="nav-tab" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span>Oración</span>
+          <span id="prayerCountBadge" class="badge-count">4</span>
+        </button>
+        <button data-tab="devotional" class="nav-tab" type="button">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <span>Devocional</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main-wrap">
+
+    <!-- Stream Error Banner -->
+    <div id="streamErrorBanner" class="error-banner hidden">
+      <div id="streamErrorText">No se pudo conectar con la señal en vivo.</div>
+      <div class="inline-group">
+        <button id="retryStreamBtn" type="button" class="btn btn-primary btn-sm">Reintentar</button>
+        <button id="fallbackDemoBtn" type="button" class="btn btn-sm">Audio respaldo</button>
+      </div>
+    </div>
+
+    <!-- PWA Install Banner (hidden once installed) -->
+    <div id="installBanner" class="install-banner hidden">
+      <div class="install-banner-text">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        <span><strong>Instala la app en tu celular</strong> para escuchar con un toque desde tu pantalla de inicio.</span>
+      </div>
+      <div class="inline-group">
+        <button id="bannerInstallBtn" type="button" class="btn btn-primary btn-sm">Instalar ahora</button>
+        <button id="dismissInstallBannerBtn" type="button" class="btn btn-sm">Ahora no</button>
+      </div>
+    </div>
+
+    <!-- TAB 1: EN VIVO -->
+    <section id="tab-live" class="tab-panel">
+      <div class="card hero-player">
+        <div class="hero-art">
+          <div id="logoPlate" class="logo-showcase">
+            <img src="./icons/logo.webp" onerror="this.src='./icons/logo.jpg'" alt="Logo oficial Radio Avivamiento Andahuaylas — Una Radio con Poder de Dios" />
+          </div>
+          <div class="chip-row">
+            <span id="liveModeChip" class="chip chip-strong">Señal Oficial HD · 128 kbps</span>
+            <span class="chip tabular">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <span id="listenersCount">--</span>
+            </span>
+            <span id="frequencyChip" class="chip mono">Online HD</span>
+          </div>
+        </div>
+
+        <div class="hero-body">
+          <div>
+            <div class="kicker-row">
+              <span class="kicker">
+                <span class="eq-group" aria-hidden="true">
+                  <span class="eq-bar paused"></span>
+                  <span class="eq-bar paused"></span>
+                  <span class="eq-bar paused"></span>
+                  <span class="eq-bar paused"></span>
+                </span>
+                <span id="nowPlayingLabel">SEÑAL EN VIVO</span>
+              </span>
+              <span id="showTimeRange" class="mono tabular" style="font-size:12px;color:var(--muted);">--:-- PET</span>
+            </div>
+
+            <h1 id="currentShowTitle" class="hero-title">Radio Avivamiento Andahuaylas</h1>
+            <p id="currentShowMeta" class="hero-meta"><strong>Una Radio con Poder de Dios</strong> · Andahuaylas, Apurímac, Perú.</p>
+
+            <div class="track-box">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+              <div class="min-w-0" style="flex:1">
+                <div class="track-label">Sonando ahora</div>
+                <div id="currentTrackText" class="track-title truncate">Conectando metadatos...</div>
+              </div>
+              <button id="refreshMetaBtn" type="button" class="btn btn-icon btn-sm" title="Actualizar canción">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="viz-box">
+            <div class="viz-header">
+              <span>Espectro de audio en vivo</span>
+              <span id="elapsedTime" class="mono tabular">00:00</span>
+            </div>
+            <canvas id="spectrumCanvas" aria-label="Visualizador de audio"></canvas>
+          </div>
+
+          <div class="form-stack">
+            <div class="controls-main">
+              <div class="play-cluster">
+                <button id="mainPlayBtn" type="button" class="play-btn-lg" aria-label="Reproducir o pausar">
+                  <svg id="mainPlayIcon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="margin-left:2px"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                  <svg id="mainPauseIcon" width="24" height="24" class="hidden" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+                  <svg id="mainSpinnerIcon" width="24" height="24" class="hidden spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="9" opacity="0.25"/><path d="M12 3a9 9 0 0 1 9 9" stroke-linecap="round"/></svg>
+                </button>
+                <div>
+                  <div id="playerActionLabel" class="play-label">Escuchar en vivo</div>
+                  <div id="playerSubStatus" class="play-sub">Señal directa · stream.biszo.com</div>
+                </div>
+              </div>
+
+              <div class="vol-cluster">
+                <button id="muteBtn" type="button" class="btn btn-icon btn-sm" aria-label="Silenciar">
+                  <svg id="volHighIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                  <svg id="volMuteIcon" width="16" height="16" class="hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                </button>
+                <input id="volumeSlider" type="range" min="0" max="100" value="80" class="studio-range" aria-label="Volumen" />
+                <span id="volumeReadout" class="mono tabular" style="font-size:12px;color:var(--muted);width:34px;text-align:right;">80%</span>
+              </div>
+            </div>
+
+            <div class="controls-secondary">
+              <div class="inline-group">
+                <select id="streamQualitySelect" class="select-pill" aria-label="Calidad de señal">
+                  <option value="hd">En Vivo HD (HTTPS 128k)</option>
+                  <option value="lite">En Vivo Alterna (HTTP)</option>
+                  <option value="demo">Audio Respaldo</option>
+                </select>
+                <select id="sleepTimerSelect" class="select-pill" aria-label="Temporizador de apagado">
+                  <option value="0">Apagado: Off</option>
+                  <option value="15">Apagar en 15 min</option>
+                  <option value="30">Apagar en 30 min</option>
+                  <option value="60">Apagar en 60 min</option>
+                </select>
+              </div>
+              <div class="inline-group">
+                <a id="liveWhatsappCta" href="https://wa.me/51950086926" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
+                  WhatsApp
+                </a>
+                <button id="likeStationBtn" type="button" class="btn btn-sm">
+                  <svg id="likeStationIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                  <span id="likeStationLabel">Guardar</span>
+                </button>
+                <button id="shareStationBtn" type="button" class="btn btn-sm">Compartir</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Companion Grid -->
+      <div class="grid-companion">
+        <div class="card card-pad">
+          <div class="card-title-row">
+            <h2>Siguiente al aire hoy</h2>
+            <button type="button" data-goto="schedule" class="link-btn">Ver todo</button>
+          </div>
+          <div id="upcomingShowsList" class="sub-stack"></div>
+        </div>
+
+        <div class="card card-pad" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+          <div>
+            <div class="card-title-row" style="margin-bottom:6px;">
+              <span class="kicker" style="letter-spacing:0.07em;">Versículo del día</span>
+              <button id="copyVerseBtn" type="button" class="btn btn-sm">Copiar</button>
+            </div>
+            <blockquote id="homeVerseText" class="verse-quote"></blockquote>
+            <p id="homeVerseRef" class="verse-ref"></p>
+          </div>
+          <div class="item-foot">
+            <span style="font-size:12px;color:var(--muted);">Reflexión y oración guiada para hoy.</span>
+            <button type="button" data-goto="devotional" class="btn btn-primary btn-sm">Leer devocional</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cabina en vivo -->
+      <div class="card card-pad">
+        <div class="section-head" style="margin-bottom:16px;">
+          <div>
+            <h2 style="font-size:17px;">Cabina en vivo — Saludos y pedidos</h2>
+            <p>Escríbenos desde Andahuaylas, Apurímac o cualquier parte del mundo.</p>
+          </div>
+          <div class="inline-group">
+            <button id="copyWhatsappBtn" type="button" class="btn btn-sm tabular">Copiar +51 950 086 926</button>
+            <a id="cabinaWhatsappBtn" href="https://wa.me/51950086926" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">Abrir WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="grid-cabina">
+          <form id="greetingForm" class="form-stack">
+            <div class="form-row-2">
+              <input id="greetingName" class="field" type="text" required placeholder="Tu nombre" />
+              <input id="greetingCity" class="field" type="text" placeholder="Distrito / Ciudad" />
+            </div>
+            <textarea id="greetingText" class="field" rows="2" required placeholder="Escribe tu saludo o canción solicitada..." style="resize:none"></textarea>
+            <div class="inline-group">
+              <button type="submit" class="btn btn-primary btn-sm">Publicar en muro</button>
+              <button id="sendGreetingWhatsappBtn" type="button" class="btn btn-sm">Enviar por WhatsApp →</button>
+            </div>
+          </form>
+          <div id="greetingsFeed" class="sub-stack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: PROGRAMACIÓN -->
+    <section id="tab-schedule" class="tab-panel hidden">
+      <div class="section-head">
+        <div>
+          <h2>Programación Semanal</h2>
+          <p>Hora local de Perú (GMT-5). Activa recordatorios para tus programas favoritos.</p>
+        </div>
+        <span id="scheduleDayIndicator" class="chip chip-strong"></span>
+      </div>
+      <div id="daySelectorBar" class="filter-strip"></div>
+      <div id="scheduleGrid" class="grid-2"></div>
+    </section>
+
+    <!-- TAB 3: MENSAJES -->
+    <section id="tab-messages" class="tab-panel hidden">
+      <div class="section-head">
+        <div>
+          <h2>Mensajes y Predicaciones</h2>
+          <p>Series bíblicas, reflexiones y enseñanzas para edificar tu fe.</p>
+        </div>
+        <div style="width:100%;max-width:260px;">
+          <input id="messageSearch" class="field" type="search" placeholder="Buscar mensaje..." />
+        </div>
+      </div>
+      <div id="messageCategoryBar" class="filter-strip"></div>
+      <div id="sermonPlayerBox" class="card card-pad hidden" style="border-color:var(--primary);">
+        <div class="card-title-row">
+          <div class="min-w-0">
+            <span class="kicker" style="font-size:11px;">Vista previa de mensaje</span>
+            <h3 id="sermonActiveTitle" class="truncate"></h3>
+            <p id="sermonActiveSpeaker" style="margin:0;font-size:12px;color:var(--muted);"></p>
+          </div>
+          <button id="sermonCloseBtn" type="button" class="btn btn-sm">Volver a vivo</button>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;">
+          <button id="sermonToggleBtn" type="button" class="play-btn-sm" aria-label="Pausar o reanudar mensaje">
+            <svg id="sermonPlaySvg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-left:2px"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <svg id="sermonPauseSvg" width="16" height="16" class="hidden" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+          </button>
+          <span id="sermonTimeCurr" class="mono tabular" style="font-size:12px;color:var(--muted);">00:00</span>
+          <input id="sermonSeekSlider" type="range" min="0" max="100" value="0" class="studio-range" />
+          <span id="sermonTimeTotal" class="mono tabular" style="font-size:12px;color:var(--muted);">00:00</span>
+        </div>
+      </div>
+      <div id="messagesList" class="grid-2"></div>
+    </section>
+
+    <!-- TAB 4: ORACIÓN -->
+    <section id="tab-prayer" class="tab-panel hidden">
+      <div class="section-head">
+        <div>
+          <h2>Muro de Oración</h2>
+          <p>Comparte tu petición para que el equipo de intercesión ore contigo.</p>
+        </div>
+        <a id="prayerWhatsappTop" href="https://wa.me/51950086926" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">Pedir oración por WhatsApp</a>
+      </div>
+      <div class="grid-prayer">
+        <form id="prayerForm" class="card card-pad form-stack">
+          <h3 style="margin:0;font-size:15px;">Enviar nueva petición</h3>
+          <div>
+            <label for="prayerName" class="field-label">Tu nombre</label>
+            <input id="prayerName" class="field" type="text" placeholder="Ej. María G." />
+          </div>
+          <label style="display:inline-flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;">
+            <input id="prayerAnon" type="checkbox" />
+            <span>Publicar de forma anónima</span>
+          </label>
+          <div>
+            <label for="prayerCategory" class="field-label">Motivo principal</label>
+            <select id="prayerCategory" class="field">
+              <option value="Sanidad">Sanidad</option>
+              <option value="Familia">Familia</option>
+              <option value="Trabajo">Trabajo y Provisión</option>
+              <option value="Salvación">Salvación</option>
+              <option value="Gratitud">Gratitud / Testimonio</option>
+            </select>
+          </div>
+          <div>
+            <label for="prayerText" class="field-label">¿Por qué oramos hoy?</label>
+            <textarea id="prayerText" class="field" rows="4" required placeholder="Escribe tu petición..." style="resize:none"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Publicar en el muro</button>
+          <button id="sendPrayerWhatsappBtn" type="button" class="btn btn-full">Enviar directo por WhatsApp (950 086 926)</button>
+        </form>
+        <div class="form-stack">
+          <div id="prayerFilterBar" class="filter-strip"></div>
+          <div id="prayerList" class="sub-stack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 5: DEVOCIONAL -->
+    <section id="tab-devotional" class="tab-panel hidden">
+      <div class="section-head">
+        <div>
+          <h2>Devocional Diario</h2>
+          <p>Lectura bíblica, reflexión y oración para fortalecer tu espíritu.</p>
+        </div>
+        <div class="inline-group">
+          <button id="fontSmallerBtn" type="button" class="btn btn-sm">A-</button>
+          <button id="fontLargerBtn" type="button" class="btn btn-sm">A+</button>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <button id="devoPrevBtn" type="button" class="btn btn-sm">← Anterior</button>
+        <span id="devoIndexLabel" class="tabular" style="font-size:12px;color:var(--muted);font-weight:600;">Día 1 de 7</span>
+        <button id="devoNextBtn" type="button" class="btn btn-sm">Siguiente →</button>
+      </div>
+      <article class="card devo-article">
+        <header style="padding-bottom:16px;border-bottom:1px solid var(--border);">
+          <span id="devoLabel" class="kicker">Lectura del día</span>
+          <h3 id="devoTitle" class="hero-title" style="margin:6px 0 4px;"></h3>
+          <p id="devoAuthor" style="margin:0;font-size:12px;color:var(--muted);"></p>
+        </header>
+        <blockquote class="devo-verse">
+          <p id="devoVerse" style="margin:0 0 6px;font-weight:600;"></p>
+          <footer id="devoRef" style="font-size:12px;font-weight:700;color:var(--muted);"></footer>
+        </blockquote>
+        <div id="devoBody" class="form-stack"></div>
+        <div class="devo-prayer">
+          <span class="kicker" style="font-size:11px;">Oración guiada</span>
+          <p id="devoPrayer" style="margin:6px 0 0;font-style:italic;"></p>
+        </div>
+        <div class="inline-group" style="justify-content:space-between;">
+          <button id="copyDevoBtn" type="button" class="btn btn-primary btn-sm">Copiar devocional</button>
+          <button id="markDevoReadBtn" type="button" class="btn btn-sm">Marcar como leído</button>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <footer class="app-footer">
+    © <span id="footerYear">2026</span> Radio Avivamiento Andahuaylas — “Una Radio con Poder de Dios” · Andahuaylas, Apurímac, Perú · WhatsApp +51 950 086 926
+  </footer>
+
+  <!-- Persistent Mini Player -->
+  <div id="miniPlayer" class="mini-player hidden">
+    <div class="mini-inner">
+      <button id="miniJumpLiveBtn" type="button" class="brand-btn min-w-0">
+        <div class="logo-chip" style="width:46px;height:34px;">
+          <img src="./icons/logo.webp" onerror="this.src='./icons/logo.jpg'" alt="Radio Avivamiento" />
+        </div>
+        <div class="min-w-0">
+          <div id="miniTitle" class="brand-name truncate" style="font-size:13px;">Radio Avivamiento Andahuaylas</div>
+          <div id="miniSubtitle" class="brand-sub truncate">En pausa</div>
+        </div>
+      </button>
+      <div class="inline-group">
+        <button id="miniMuteBtn" type="button" class="btn btn-icon btn-sm" aria-label="Silenciar">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+        </button>
+        <button id="miniPlayBtn" type="button" class="play-btn-sm" aria-label="Reproducir o pausar">
+          <svg id="miniPlayIcon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-left:2px"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+          <svg id="miniPauseIcon" width="16" height="16" class="hidden" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- iOS / Manual Install Modal -->
+  <div id="installModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Instalar Radio Avivamiento Andahuaylas</h3>
+        <button id="closeInstallModalBtn" type="button" class="btn btn-icon btn-sm" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="modal-body form-stack">
+        <p style="margin:0;font-size:13px;color:var(--muted);">
+          Agrega la radio a la pantalla de inicio de tu celular para abrirla como app con su ícono oficial:
+        </p>
+        <div class="sub-row" style="flex-direction:column;">
+          <strong style="font-size:13px;">En iPhone / iPad (Safari):</strong>
+          <ol class="install-steps" style="margin-top:6px;">
+            <li>Toca el botón <strong>Compartir</strong> (cuadro con flecha hacia arriba).</li>
+            <li>Desliza y elige <strong>“Agregar a inicio”</strong>.</li>
+            <li>Pulsa <strong>Agregar</strong> arriba a la derecha.</li>
+          </ol>
+        </div>
+        <div class="sub-row" style="flex-direction:column;">
+          <strong style="font-size:13px;">En Android (Chrome):</strong>
+          <ol class="install-steps" style="margin-top:6px;">
+            <li>Toca el menú <strong>⋮</strong> (tres puntos arriba a la derecha).</li>
+            <li>Elige <strong>“Instalar aplicación”</strong> o <strong>“Agregar a la pantalla principal”</strong>.</li>
+          </ol>
+        </div>
+        <button id="okInstallModalBtn" type="button" class="btn btn-primary btn-full">Entendido</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Settings Modal -->
+  <div id="settingsModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Ajustes de la emisora</h3>
+        <button id="closeSettingsBtn" type="button" class="btn btn-icon btn-sm" aria-label="Cerrar">✕</button>
+      </div>
+      <form id="settingsForm" class="modal-body form-stack">
+        <div class="form-row-2">
+          <div>
+            <label for="cfgName" class="field-label">Nombre</label>
+            <input id="cfgName" class="field" type="text" />
+          </div>
+          <div>
+            <label for="cfgFreq" class="field-label">Etiqueta / Frecuencia</label>
+            <input id="cfgFreq" class="field" type="text" />
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div>
+            <label for="cfgCity" class="field-label">Ciudad / País</label>
+            <input id="cfgCity" class="field" type="text" />
+          </div>
+          <div>
+            <label for="cfgWhatsapp" class="field-label">WhatsApp</label>
+            <input id="cfgWhatsapp" class="field" type="text" />
+          </div>
+        </div>
+        <div>
+          <label for="cfgSlogan" class="field-label">Lema oficial</label>
+          <input id="cfgSlogan" class="field" type="text" />
+        </div>
+        <div>
+          <label for="cfgStreamHd" class="field-label">URL Principal (HTTPS)</label>
+          <input id="cfgStreamHd" class="field mono" type="url" />
+        </div>
+        <div>
+          <label for="cfgStreamLite" class="field-label">URL Alterna (HTTP)</label>
+          <input id="cfgStreamLite" class="field mono" type="url" />
+        </div>
+        <div class="item-foot">
+          <button id="resetSettingsBtn" type="button" class="btn btn-sm">Restaurar oficiales</button>
+          <div class="inline-group">
+            <button id="cancelSettingsBtn" type="button" class="btn btn-sm">Cancelar</button>
+            <button type="submit" class="btn btn-primary btn-sm">Guardar</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toastStack" class="toast-stack"></div>
+  <audio id="radioAudio" preload="none" crossorigin="anonymous"></audio>
+  <script src="./app.js" defer></script>
+</body>
+</html>

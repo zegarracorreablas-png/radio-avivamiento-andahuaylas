@@ -1,0 +1,53 @@
+{
+  "name": "Radio Avivamiento Andahuaylas",
+  "short_name": "Avivamiento",
+  "description": "Una Radio con Poder de Dios. Escucha en vivo desde Andahuaylas, Apurímac, Perú. WhatsApp +51 950 086 926.",
+  "lang": "es-PE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#ffffff",
+  "theme_color": "#0c3694",
+  "categories": ["music", "lifestyle", "news"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Escuchar en vivo",
+      "short_name": "En vivo",
+      "url": "./?tab=live",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Peticiones de oración",
+      "short_name": "Oración",
+      "url": "./?tab=prayer",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Devocional diario",
+      "short_name": "Devocional",
+      "url": "./?tab=devotional",
+      "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
